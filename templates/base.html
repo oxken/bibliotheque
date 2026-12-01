@@ -1,0 +1,18 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+  <head> 
+    <title>{% block titre %}Bibliothèque{% endblock %}</title> 
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalogue/style.css' %}">
+    {% block css %}{% endblock %}
+  </head> 
+  <body> 
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'catalogue/style.css' %}"> 
+    <nav>
+      <a href="{% url 'catalogue:accueil' %}">Accueil</a> 
+      <a href="{% url 'catalogue:a_propos' %}">À propos</a> 
+    </nav>  
+    <main>{% block contenu %}{% endblock %}</main> 
+  </body> 
+</html>
