@@ -1,29 +1,176 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    margin: 0;
-    padding: 20px;
+html {
+    height: 100%;
 }
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+}
+
+/* Navigation */
 nav {
-    background-color: #333;
-    padding: 10px;
+    background-color: #111827;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin-right: 15px;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: yellow;
+    color: #60a5fa;
 }
 
+/* Contenu principal */
+main {
+    flex: 1;
+
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Titres */
 h1 {
-    color: darkblue;
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 20px;
 }
 
+h2 {
+    color: #334155;
+    margin-top: 35px;
+}
+
+/* Texte */
 p {
+    text-align: center;
     font-size: 18px;
+    color: #475569;
+}
+
+/* Liste des membres */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #f8fafc;
+    color: #1e293b;
+
+    padding: 15px;
+    margin: 12px 0;
+
+    border-left: 5px solid #2563eb;
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+li:hover {
+    background-color: #eff6ff;
+    transform: translateX(5px);
+}
+
+/* Footer */
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 12px;
+}
+
+/* Responsive tablette */
+@media (max-width: 768px) {
+
+    main {
+        width: 90%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    nav a {
+        margin: 0 10px;
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    li {
+        padding: 12px;
+    }
+}
+
+/* Responsive mobile */
+@media (max-width: 480px) {
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    main {
+        width: 95%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    li {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    footer {
+        font-size: 11px;
+        padding: 6px;
+    }
 }

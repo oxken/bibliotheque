@@ -1,6 +1,8 @@
 <!DOCTYPE html> 
 <html lang="fr"> 
   <head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block titre %}Bibliothèque{% endblock %}</title> 
     {% load static %}
     <link rel="stylesheet" href="{% static 'catalogue/style.css' %}">
@@ -14,5 +16,8 @@
       <a href="{% url 'catalogue:a_propos' %}">À propos</a> 
     </nav>  
     <main>{% block contenu %}{% endblock %}</main> 
+    <footer>
+      <p>&copy; 2026 Bibliothèque. Tous droits réservés.</p>
+    </footer>
   </body> 
 </html>
